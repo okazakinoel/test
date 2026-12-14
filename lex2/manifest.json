@@ -1,6 +1,6 @@
 {
   "name": "My Web App",
-  "short_name": "WebApp",
+  "short_name": "LexiNote",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
